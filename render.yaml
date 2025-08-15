@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: resume-qa-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    autoDeploy: true
+    envVars:
+      - key: HF_TOKEN
+        sync: false
